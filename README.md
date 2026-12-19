@@ -4,20 +4,26 @@ Homebrew tap for [ihororlovskyi](https://github.com/ihororlovskyi) projects.
 
 ## Install
 
-```zsh
+```sh
 brew tap ihororlovskyi/tap
-brew install --cask sysbar
-brew install --cask chytanka
+brew trust --cask ihororlovskyi/tap/minimon
+brew install --cask ihororlovskyi/tap/minimon
+```
+
+For Chytanka:
+
+```sh
+brew trust --cask ihororlovskyi/tap/chytanka
+brew install --cask ihororlovskyi/tap/chytanka
 ```
 
 ## Casks
 
-- [`sysbar`](Casks/sysbar.rb) - tiny macOS menu-bar monitor for Apple Silicon (CPU/GPU/RAM).
-- [`chytanka`](Casks/chytanka.rb) - menu bar app that reads the selected text aloud in Ukrainian.
+- [`minimon`](Casks/minimon.rb): menu bar monitor for CPU, GPU, and RAM on Apple Silicon Macs. Replaces `sysbar`.
+- [`chytanka`](Casks/chytanka.rb): menu bar app that reads the selected text aloud in Ukrainian.
 
 ## Releases
 
-The `sysbar` cask is bumped automatically by the
-[`release` workflow](https://github.com/ihororlovskyi/sysbar/blob/main/.github/workflows/release.yml)
-in `ihororlovskyi/sysbar` whenever a `v*` tag is pushed. The `chytanka` cask is
-bumped by hand for now.
+The `minimon` cask is updated by the
+[Minimon release workflow](https://github.com/ihororlovskyi/minimon/blob/main/.github/workflows/release.yml).
+The `chytanka` cask is updated manually.

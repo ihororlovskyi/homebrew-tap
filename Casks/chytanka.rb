@@ -1,8 +1,8 @@
 cask "chytanka" do
-  version "0.0.6"
-  sha256 "0fda42b606ef214d51713f5e770e2273c525a2c946c921bff4d9bef1d42ef5a2"
+  version "0.0.7"
+  sha256 "9f21d4957f608f9a756ddba6d950688dc4f80fb82ff54f3c62539d655a37d197"
 
-  url "https://github.com/ihororlovskyi/chytanka/releases/download/#{version}/Chytanka-#{version}.zip"
+  url "https://github.com/ihororlovskyi/chytanka/releases/download/v#{version}/Chytanka-v#{version}.zip"
   name "Chytanka"
   desc "Menu bar app that reads the selected text aloud in Ukrainian"
   homepage "https://github.com/ihororlovskyi/chytanka"

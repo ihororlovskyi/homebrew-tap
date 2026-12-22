@@ -1,6 +1,6 @@
 cask "chytanka" do
-  version "0.0.9"
-  sha256 "a3dd1c94cbf5aa0fdcfd846045353dc2de0d305eb9b3c71d21f85e7701d9c5e1"
+  version "0.0.10"
+  sha256 "182bd6c149ee731e786ae189b279e23d4a14252564622fcbb55880f33597c33a"
 
   url "https://github.com/ihororlovskyi/chytanka/releases/download/v#{version}/Chytanka-v#{version}.zip"
   name "Chytanka"

@@ -17,13 +17,21 @@ brew trust --cask ihororlovskyi/tap/chytanka
 brew install --cask ihororlovskyi/tap/chytanka
 ```
 
+For MovaSwitch:
+
+```sh
+brew trust --cask ihororlovskyi/tap/mova-switch
+brew install --cask ihororlovskyi/tap/mova-switch
+```
+
 ## Casks
 
 - [`minimon`](Casks/minimon.rb): menu bar monitor for CPU, GPU, and RAM on Apple Silicon Macs. Replaces `sysbar`.
 - [`chytanka`](Casks/chytanka.rb): menu bar app that reads the selected text aloud in Ukrainian.
+- [`mova-switch`](Casks/mova-switch.rb): menu bar app that fixes words typed in the wrong English or Ukrainian layout.
 
 ## Releases
 
 The `minimon` cask is updated by the
 [Minimon release workflow](https://github.com/ihororlovskyi/minimon/blob/main/.github/workflows/release.yml).
-The `chytanka` cask is updated manually.
+The `chytanka` and `mova-switch` casks are updated manually.

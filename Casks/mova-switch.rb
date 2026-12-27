@@ -1,6 +1,6 @@
 cask "mova-switch" do
-  version "0.0.1"
-  sha256 "06ac4bc24c873b38166ef1712953c3d4d43d7a8739ada6f87433dff0f2932792"
+  version "0.0.3"
+  sha256 "f71f5d6d0479bd1792faf79485db60e2ef9ea30ecbdcd3e69552fcb5fb892009"
 
   url "https://github.com/ihororlovskyi/mova-switch/releases/download/v#{version}/MovaSwitch-v#{version}.zip"
   name "MovaSwitch"

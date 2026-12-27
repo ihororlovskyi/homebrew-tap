@@ -1,6 +1,6 @@
 cask "minimon" do
-  version "0.0.10"
-  sha256 "ceb7a023f8445c68de5981b6bf17011a4bd867231e46bd11780c5007a2495837"
+  version "0.0.11"
+  sha256 "8010cf31bf9cfc48e545ac770fc6d9d2003e3584299dcf12112baaa0ae84738c"
 
   url "https://github.com/ihororlovskyi/minimon/releases/download/v#{version}/minimon-#{version}.zip"
   name "MiniMon"

@@ -1,8 +1,8 @@
 cask "mova-switch" do
-  version "0.0.3"
-  sha256 "f71f5d6d0479bd1792faf79485db60e2ef9ea30ecbdcd3e69552fcb5fb892009"
+  version "0.0.4"
+  sha256 "419ca381dc661abef42185ea604a93af9277243db6d770f42acdd6a5404c8377"
 
-  url "https://github.com/ihororlovskyi/mova-switch/releases/download/v#{version}/MovaSwitch-v#{version}.zip"
+  url "https://github.com/ihororlovskyi/mova-switch/releases/download/#{version}/MovaSwitch-v#{version}.zip"
   name "MovaSwitch"
   desc "Menu bar app that fixes words typed in the wrong English or Ukrainian layout"
   homepage "https://github.com/ihororlovskyi/mova-switch"

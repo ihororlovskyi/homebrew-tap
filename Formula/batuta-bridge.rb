@@ -21,17 +21,18 @@ class BatutaBridge < Formula
       end
     end
   end
+  # .tar.gz here: for .tar.xz Homebrew installs its own xz, which fails on an older glibc.
   on_linux do
     on_arm do
       resource "node" do
-        url "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.xz"
-        sha256 "1d72b6c0f94bed300f455af7a57c373b1b899cf6768c51176b336a200db5de31"
+        url "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz"
+        sha256 "b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8"
       end
     end
     on_intel do
       resource "node" do
-        url "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.xz"
-        sha256 "e18f625c59096773a08eabc889e41a9b44a265478ca3ad36441b66f8216dde17"
+        url "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz"
+        sha256 "dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937"
       end
     end
   end

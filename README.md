@@ -31,17 +31,13 @@ brew trust --formula ihororlovskyi/tap/batuta-bridge
 brew install ihororlovskyi/tap/batuta-bridge
 ```
 
-The formula also installs `sb` and `session-bridge`, the names from 0.0.1, so it conflicts with `ast-bro`, which has
-its own `sb`. An older copy installed with `npm link` depends on `npm prefix -g` and `brew --prefix`:
-
-1. Different folders: both copies work, and the first one in `PATH` runs.
-1. The same folder: `brew install` stops at the link step and the old command keeps working. To switch, run
-   `npm rm -g session-bridge` and `brew link batuta-bridge`; to go back, run `brew unlink batuta-bridge` and
-   `npm link` in the clone.
+The formula also installs `sb` and `session-bridge`, the names from before the first public release, so it conflicts
+with `ast-bro`, which has its own `sb`. If you have the internal `session-bridge`, read
+[how to move](https://github.com/ihororlovskyi/batuta-bridge#moving-from-session-bridge) first.
 
 ## Formulae
 
-- [`batuta-bridge`](Formula/batuta-bridge.rb): reads and prompts local Claude Code and Codex sessions. Command: `batuta-bridge`; `sb` and `session-bridge` are the names from 0.0.1.
+- [`batuta-bridge`](Formula/batuta-bridge.rb): reads and prompts local Claude Code and Codex sessions. Command: `batuta-bridge`; `sb` and `session-bridge` are its old names.
 
 ## Casks
 

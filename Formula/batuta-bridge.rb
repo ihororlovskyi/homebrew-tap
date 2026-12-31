@@ -1,8 +1,8 @@
 class BatutaBridge < Formula
   desc "Read and prompt local Claude Code and Codex sessions"
-  homepage "https://github.com/ihororlovskyi/session-bridge"
-  url "https://github.com/ihororlovskyi/session-bridge/releases/download/0.0.2/batuta-bridge-0.0.2.tar.gz"
-  sha256 "5eaba667f39b10a6b8f1980d796829cbd169111ba572fd26ea5f8df2b3d1068f"
+  homepage "https://github.com/ihororlovskyi/batuta-bridge"
+  url "https://github.com/ihororlovskyi/batuta-bridge/releases/download/0.0.1/batuta-bridge-0.0.1.tar.gz"
+  sha256 "0204bd5dc94c5a25e6797ad3749b39ead3bc3d0a845afbcacc2bd227b3f4977f"
   license "MIT"
 
   # The official build of Node.js, for this program only. The node formulae have no bottles for
@@ -45,7 +45,9 @@ class BatutaBridge < Formula
     # Not under node_modules: Node.js does not run TypeScript from there.
     libexec.install "node_modules", "package.json", "src"
     (libexec/"bin").install "node/bin/node"
-    # sb and session-bridge are the names from before 0.0.2.
+    # The notices of Node.js and of the libraries inside it go with its binary.
+    libexec.install "node/LICENSE" => "LICENSE-node"
+    # sb and session-bridge are the names from before the first public release.
     %w[batuta-bridge sb session-bridge].each do |name|
       (bin/name).write <<~SH
         #!/bin/sh

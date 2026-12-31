@@ -24,17 +24,21 @@ brew trust --cask ihororlovskyi/tap/mova-switch
 brew install --cask ihororlovskyi/tap/mova-switch
 ```
 
-For Batuta Bridge, a command-line tool. If you installed its first version, `session-bridge`, with `npm link`, run `npm rm -g session-bridge` first:
-with Node.js from Homebrew both copies want the same `bin/sb`.
+For Batuta Bridge, a command-line tool:
 
 ```sh
 brew trust --formula ihororlovskyi/tap/batuta-bridge
 brew install ihororlovskyi/tap/batuta-bridge
 ```
 
+An older `session-bridge` installed with `npm link` can stay: the first copy in `PATH` runs. Only when its Node.js
+is from Homebrew do both copies want the same `bin/sb`: `brew install` then stops at the link step, and the
+old command keeps working. To switch, run `npm rm -g session-bridge` and `brew link batuta-bridge`; to go back,
+run `brew unlink batuta-bridge` and `npm link` in the clone.
+
 ## Formulae
 
-- [`batuta-bridge`](Formula/batuta-bridge.rb): reads and prompts local Claude Code and Codex sessions. Command: `batuta-bridge`; `sb` is the name from 0.0.1.
+- [`batuta-bridge`](Formula/batuta-bridge.rb): reads and prompts local Claude Code and Codex sessions. Command: `batuta-bridge`; `sb` and `session-bridge` are the names from 0.0.1.
 
 ## Casks
 

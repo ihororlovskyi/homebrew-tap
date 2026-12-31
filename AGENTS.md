@@ -1,13 +1,21 @@
 # AGENTS.md
 
-This public repository is a Homebrew tap with one cask per app in `Casks/`. `README.md`, "Releases",
-says how each cask is updated.
+This public repository is a Homebrew tap with one cask per app in `Casks/` and command-line tools in
+`Formula/`. `README.md`, "Releases", says how each one is updated.
 
 ## Casks
 
 1. Change `version` and `sha256` together: the checksum is that of the release ZIP the cask's `url`
    points to.
 1. After renaming a cask, map its old name to the new one in `cask_renames.json`.
+
+## Formulae
+
+1. Change `url` and `sha256` together: the checksum is that of the source archive of the release tag.
+1. `batuta-bridge` carries the official Node.js build. For a new Node.js 24 release change the version in
+   all four `node` resources, take the checksums from `SHASUMS256.txt` of that release, and add or raise
+   `revision` when the formula version stays the same.
+1. Test an install with `brew install --dry-run` first: it must not install or upgrade other formulae.
 
 ## Git and replies
 

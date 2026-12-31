@@ -31,10 +31,13 @@ brew trust --formula ihororlovskyi/tap/batuta-bridge
 brew install ihororlovskyi/tap/batuta-bridge
 ```
 
-An older `session-bridge` installed with `npm link` can stay: the first copy in `PATH` runs. Only when its Node.js
-is from Homebrew do both copies want the same `bin/sb`: `brew install` then stops at the link step, and the
-old command keeps working. To switch, run `npm rm -g session-bridge` and `brew link batuta-bridge`; to go back,
-run `brew unlink batuta-bridge` and `npm link` in the clone.
+The formula also installs `sb` and `session-bridge`, the names from 0.0.1, so it conflicts with `ast-bro`, which has
+its own `sb`. An older copy installed with `npm link` depends on `npm prefix -g` and `brew --prefix`:
+
+1. Different folders: both copies work, and the first one in `PATH` runs.
+1. The same folder: `brew install` stops at the link step and the old command keeps working. To switch, run
+   `npm rm -g session-bridge` and `brew link batuta-bridge`; to go back, run `brew unlink batuta-bridge` and
+   `npm link` in the clone.
 
 ## Formulae
 

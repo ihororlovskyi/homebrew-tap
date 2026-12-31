@@ -31,6 +31,9 @@ brew trust --formula ihororlovskyi/tap/batuta-bridge
 brew install ihororlovskyi/tap/batuta-bridge
 ```
 
+If you installed its first version, `session-bridge`, with `npm link`, run `npm rm -g session-bridge` first:
+with Node.js from Homebrew both copies want the same `bin/sb`.
+
 ## Formulae
 
 - [`batuta-bridge`](Formula/batuta-bridge.rb): reads and prompts local Claude Code and Codex sessions. Command: `batuta-bridge`; `sb` is the name from 0.0.1.

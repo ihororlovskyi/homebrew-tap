@@ -1,8 +1,9 @@
 class BatutaBridge < Formula
   desc "Read and prompt local Claude Code and Codex sessions"
-  homepage "https://github.com/ihororlovskyi/batuta-bridge"
-  url "https://github.com/ihororlovskyi/batuta-bridge/archive/refs/tags/0.0.2.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  homepage "https://github.com/ihororlovskyi/session-bridge"
+  url "https://github.com/ihororlovskyi/session-bridge/releases/download/0.0.2/batuta-bridge-0.0.2.tar.gz"
+  sha256 "5eaba667f39b10a6b8f1980d796829cbd169111ba572fd26ea5f8df2b3d1068f"
+  license "MIT"
 
   # The official build of Node.js, for this program only. The node formulae have no bottles for
   # older macOS versions: there they build from source and upgrade shared libraries.

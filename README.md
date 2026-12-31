@@ -24,15 +24,13 @@ brew trust --cask ihororlovskyi/tap/mova-switch
 brew install --cask ihororlovskyi/tap/mova-switch
 ```
 
-For Batuta Bridge, a command-line tool:
+For Batuta Bridge, a command-line tool. If you installed its first version, `session-bridge`, with `npm link`, run `npm rm -g session-bridge` first:
+with Node.js from Homebrew both copies want the same `bin/sb`.
 
 ```sh
 brew trust --formula ihororlovskyi/tap/batuta-bridge
 brew install ihororlovskyi/tap/batuta-bridge
 ```
-
-If you installed its first version, `session-bridge`, with `npm link`, run `npm rm -g session-bridge` first:
-with Node.js from Homebrew both copies want the same `bin/sb`.
 
 ## Formulae
 

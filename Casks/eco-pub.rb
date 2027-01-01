@@ -1,6 +1,6 @@
 cask "eco-pub" do
-  version "0.0.1"
-  sha256 "c44602c1ce1af55f49d478d9c6384b684384b2544e0f6216dee78f8790ed5d76"
+  version "0.0.2"
+  sha256 "74cdf90bd4b01bc9091e83f8172f0dd200f310ffdf5b1fbf3363c68c2999bde7"
 
   url "https://github.com/ihororlovskyi/eco-pub/releases/download/#{version}/EcoPub-v#{version}.zip"
   name "EcoPub"

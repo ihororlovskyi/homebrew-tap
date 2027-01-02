@@ -35,9 +35,19 @@ The formula also installs `sb` and `session-bridge`, the names from before the f
 with `ast-bro`, which has its own `sb`. If you have the internal `session-bridge`, read
 [how to move](https://github.com/ihororlovskyi/batuta-bridge#moving-from-session-bridge) first.
 
+For skl, a command-line tool:
+
+```sh
+brew trust --formula ihororlovskyi/tap/skl
+brew install ihororlovskyi/tap/skl
+```
+
+If you have skl from npm, remove it first: `npm rm -g skl-x`.
+
 ## Formulae
 
 - [`batuta-bridge`](Formula/batuta-bridge.rb): reads and prompts local Claude Code and Codex sessions. Command: `batuta-bridge`; `sb` and `session-bridge` are its old names.
+- [`skl`](Formula/skl.rb): manages skills for Claude Code, Codex, OpenCode and Pi. Command: `skl`; the npm package is `skl-x`.
 
 ## Casks
 
@@ -49,4 +59,4 @@ with `ast-bro`, which has its own `sb`. If you have the internal `session-bridge
 
 The `minimon` cask is updated by the
 [Minimon release workflow](https://github.com/ihororlovskyi/minimon/blob/main/.github/workflows/release.yml).
-The `chytanka` and `mova-switch` casks and the `batuta-bridge` formula are updated manually.
+The `chytanka` and `mova-switch` casks and the `batuta-bridge` and `skl` formulae are updated manually.

@@ -13,7 +13,7 @@ This public repository is a Homebrew tap with one cask per app in `Casks/` and c
 
 1. Change `url` and `sha256` together: the checksum is that of the source archive attached to the
    release, not of the one GitHub makes for the tag.
-1. `batuta-bridge` carries the official Node.js build. For a new Node.js 24 release change the version in
+1. `batuta-bridge` and `skl` carry the official Node.js build. For a new Node.js 24 release change the version in
    all four `node` resources, take the checksums from `SHASUMS256.txt` of that release, and add or raise
    `revision` when the formula version stays the same.
 1. Test an install with `brew install --dry-run` first: it must not install or upgrade other formulae.
